@@ -4,6 +4,10 @@ alynx-rime-config
 Alynx's RIME configuration files.
 ---------------------------------
 
+# Deprecated
+
+I've migrated most of my dotfiles into a single repo. New position is <https://github.com/AlynxZhou/alynx-dotfiles/tree/master/rime/>.
+
 # Usage
 
 First backup your old ibus-rime config.
